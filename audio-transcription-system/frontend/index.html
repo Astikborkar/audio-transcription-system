@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>www.prepxl.app</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+      <button id="themeBtn">🌙</button>
+    </div>
+
+    <h2 class="title">Circular Audio Equalizer</h2>
+
+    <!-- Visualizer -->
+    <div class="visualizer-wrapper">
+      <canvas id="visualizer" width="400" height="400"></canvas>
+    </div>
+
+    <!-- Start Mic -->
+    <button id="startBtn">Start Mic</button>
+
+    <!-- Sensitivity -->
+    <div class="control-panel">
+      <label>Sensitivity</label>
+      <input type="range" id="sensitivity" min="0.5" max="3" step="0.1" value="1.2">
+    </div>
+
+    <!-- Status 
+    <div class="status">
+      <span class="live-dot"></span> Live transcription
+    </div>   -->
+
+    <!-- Transcript -->
+    <div id="transcription-panel">
+      <div class="transcription-title">Live Transcript</div>
+      <div id="transcription"></div>
+    </div>
+
+    <!-- FPS -->
+    <div id="fps">FPS: --</div>
+
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

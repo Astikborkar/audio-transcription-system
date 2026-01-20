@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: white;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* -------- LIGHT THEME -------- */
+
+body.light {
+  background: radial-gradient(circle at top, #f8fafc, #e2e8f0);
+  color: #020617;
+}
+
+/* Main Container */
+.app-container {
+  position: relative;
+  width: 560px;
+  padding: 30px 40px 40px;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(20px);
+  border-radius: 22px;
+  box-shadow: 0 0 80px rgba(0, 255, 255, 0.18);
+  text-align: center;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+body.light .app-container {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.18);
+}
+
+/* Title */
+.title {
+  margin-top: 0;
+  font-size: 26px;
+  letter-spacing: 0.6px;
+  font-weight: 600;
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+}
+
+#themeBtn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: inherit;
+  transition: transform 0.3s ease;
+}
+
+#themeBtn:hover {
+  transform: rotate(20deg);
+}
+
+/* Visualizer */
+.visualizer-wrapper {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 20px auto 20px;
+}
+
+/* Recording Ring */
+.visualizer-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid rgba(56, 189, 248, 0.7);
+  animation: ringPulse 1.5s infinite;
+}
+
+@keyframes ringPulse {
+  0% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+  100% { opacity: 0.4; transform: scale(1); }
+}
+
+/* Canvas */
+canvas {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #020617;
+  box-shadow:
+    0 0 30px rgba(0, 255, 255, 0.45),
+    inset 0 0 40px rgba(0, 255, 255, 0.15);
+  transition: background 0.4s ease;
+}
+
+body.light canvas {
+  background: #f1f5f9;
+}
+
+/* Start Button */
+#startBtn {
+  margin-top: 10px;
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #020617;
+  background: linear-gradient(135deg, #22d3ee, #38bdf8);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.8);
+}
+
+#startBtn:hover {
+  transform: scale(1.06);
+}
+
+/* Sensitivity */
+.control-panel {
+  margin-top: 16px;
+}
+
+.control-panel input {
+  width: 220px;
+  accent-color: #38bdf8;
+}
+
+/* Status */
+.status {
+  margin-top: 18px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.live-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #22d3ee;
+  border-radius: 50%;
+  margin-right: 8px;
+  animation: pulse 1.2s infinite;
+}
+
+/* Transcript Panel */
+#transcription-panel {
+  margin-top: 20px;
+  padding: 14px 18px;
+  background: rgba(2, 6, 23, 0.7);
+  border-radius: 12px;
+  max-height: 110px;
+  overflow-y: auto;
+  transition: background 0.4s ease;
+}
+
+body.light #transcription-panel {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Transcript */
+#transcription {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* FPS */
+#fps {
+  margin-top: 10px;
+  font-size: 13px;
+  opacity: 0.7;
+  letter-spacing: 0.4px;
+}

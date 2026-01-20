@@ -1,0 +1,5 @@
+G:\audio-transcription-system\backend\src\main\java\com\prepxl\transcription\controller\AudioWebSocketHandler.java
+G:\audio-transcription-system\backend\src\main\java\com\prepxl\transcription\config\WebSocketConfig.java
+G:\audio-transcription-system\backend\src\main\java\com\prepxl\transcription\modal\AudioWebSocketHandler.java
+G:\audio-transcription-system\backend\src\main\java\com\prepxl\transcription\TranscriptionApplication.java
+G:\audio-transcription-system\backend\src\main\java\com\prepxl\transcription\service\GeminiStreamingService.java

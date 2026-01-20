@@ -1,0 +1,5 @@
+com\prepxl\transcription\TranscriptionApplication.class
+com\prepxl\transcription\controller\AudioWebSocketHandler.class
+com\prepxl\transcription\modal\AudioWebSocketHandler.class
+com\prepxl\transcription\service\GeminiStreamingService.class
+com\prepxl\transcription\config\WebSocketConfig.class
